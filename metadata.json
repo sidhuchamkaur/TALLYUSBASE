@@ -1,0 +1,6 @@
+{
+  "name": "EZ BizERP",
+  "description": "Professional-grade Shop Management ERP Web Application with a modern enterprise fintech UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
